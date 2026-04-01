@@ -1,0 +1,9 @@
+docker build -t dockerpractice .
+
+to publish to hub.docker.com
+create account at there 
+create new image there and use the image_name provided and use it to build your image 
+
+docker login
+
+docker push image_name
